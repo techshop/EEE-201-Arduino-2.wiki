@@ -11,4 +11,6 @@ Item | Cost | Quantity for class | Current stock
 [joystick](https://www.adafruit.com/products/2765) | $2.50 | 1 | ?
 [breakout board](https://www.adafruit.com/product/3246) | $1.50 | 1 | ?
 
-Total cost per student $28.90
+Total cost per student $28.90.
+
+All material for this class can be bought at Adafruit using [this wishlist](https://www.adafruit.com/wishlists?wid=425805).
