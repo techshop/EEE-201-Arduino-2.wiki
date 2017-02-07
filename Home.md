@@ -4,7 +4,7 @@
 
 The following should be bought per student:
 
-Item | Cost | Quantity for class | Current stock
+Item | Cost | Quantity for class (per student) | Current stock
 --- | --- | --- | ---
 [laser diode](https://www.adafruit.com/product/1054) | $5.95 | 1 | 2
 [pan/tilt](https://www.adafruit.com/products/1967) | $18.95 | 1 | 2
