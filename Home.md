@@ -6,10 +6,10 @@ The following should be bought per student:
 
 Item | Cost | Quantity for class | Current stock
 --- | --- | --- | ---
-[laser diode](https://www.adafruit.com/product/1054) | $5.95 | 1 | ?
-[pan/tilt](https://www.adafruit.com/products/1967) | $18.95 | 1 | ?
-[joystick](https://www.adafruit.com/products/2765) | $2.50 | 1 | ?
-[breakout board](https://www.adafruit.com/product/3246) | $1.50 | 1 | ?
+[laser diode](https://www.adafruit.com/product/1054) | $5.95 | 1 | 2
+[pan/tilt](https://www.adafruit.com/products/1967) | $18.95 | 1 | 2
+[joystick](https://www.adafruit.com/products/2765) | $2.50 | 1 | 7
+[breakout board](https://www.adafruit.com/product/3246) | $1.50 | 1 | 7
 
 Total cost per student $28.90.
 
