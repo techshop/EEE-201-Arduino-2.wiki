@@ -1,6 +1,6 @@
 ### Course material
 
-**Course assumes students will bring an Arduino with them!**
+> Course assumes students will bring an Arduino with them!
 
 The following should be bought per student:
 
