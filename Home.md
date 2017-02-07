@@ -13,4 +13,4 @@ Item | Cost | Quantity for class | Current stock
 
 Total cost per student $28.90.
 
-All material for this class can be bought at Adafruit using [this wishlist](https://www.adafruit.com/wishlists?wid=425805).
+All material for this class can be bought at Adafruit using [this wishlist](http://www.adafruit.com/wishlists/425805).
